@@ -1,0 +1,11 @@
+name: VKHT
+version: 1.0.0
+main: vn.smp.vkht.VKHT
+api-version: '1.21.4'
+commands:
+  vkht:
+    description: Vũ khí huyền thoại
+    usage: "/vkht list | give <id> [người chơi] | reset <id> | reload"
+permissions:
+  vkht.admin:
+    default: op

@@ -1,0 +1,136 @@
+# true = mỗi vũ khí chỉ được CHẾ 1 lần trên cả server
+one-per-server: true
+
+# Công thức: N = netherite ingot, C = core, B = vật phẩm gốc (material)
+#   _ N _
+#   N C N
+#   _ B _
+weapons:
+  midas_sword:
+    name: 'Kiếm Midas'
+    material: DIAMOND_SWORD
+    core: GOLD_BLOCK
+    cooldown: 30
+    damage: 0
+    description: 'Nhận khiên vàng và may mắn'
+    craftable: true
+  excalibur:
+    name: 'Excalibur'
+    material: NETHERITE_SWORD
+    core: NETHER_STAR
+    cooldown: 20
+    damage: 10
+    description: 'Chém sóng kiếm phía trước'
+    craftable: true
+  dragon_katana:
+    name: 'Long Đao'
+    material: DIAMOND_SWORD
+    core: DRAGON_BREATH
+    cooldown: 10
+    damage: 7
+    description: 'Lướt tới, chém kẻ cản đường'
+    craftable: true
+  shadow_blade:
+    name: 'Hắc Ảnh Kiếm'
+    material: DIAMOND_SWORD
+    core: ECHO_SHARD
+    cooldown: 25
+    damage: 0
+    description: 'Tàng hình và tăng tốc'
+    craftable: true
+  cloud_sword:
+    name: 'Vân Kiếm'
+    material: DIAMOND_SWORD
+    core: PHANTOM_MEMBRANE
+    cooldown: 12
+    damage: 0
+    description: 'Bay vút lên, rơi chậm'
+    craftable: true
+  ocean_sword:
+    name: 'Hải Kiếm'
+    material: DIAMOND_SWORD
+    core: HEART_OF_THE_SEA
+    cooldown: 18
+    damage: 4
+    description: 'Hút kẻ địch xung quanh'
+    craftable: true
+  mjolnir:
+    name: 'Búa Mjolnir'
+    material: STONE_AXE
+    core: LIGHTNING_ROD
+    cooldown: 15
+    damage: 9
+    description: 'Gọi sét vào mục tiêu'
+    craftable: true
+  creaking_scythe:
+    name: 'Lưỡi Hái Creaking'
+    material: DIAMOND_HOE
+    core: RESIN_CLUMP
+    cooldown: 20
+    damage: 6
+    description: 'Quét vòng và hút máu'
+    craftable: true
+  lich_staff:
+    name: 'Trượng Lich'
+    material: STONE_SWORD
+    core: WITHER_SKELETON_SKULL
+    cooldown: 8
+    damage: 0
+    description: 'Bắn đầu Wither'
+    craftable: true
+  evoker_wand:
+    name: 'Trượng Triệu Hồn'
+    material: STONE_SWORD
+    core: TOTEM_OF_UNDYING
+    cooldown: 10
+    damage: 0
+    description: 'Triệu hồi nanh đất'
+    craftable: true
+  wind_staff:
+    name: 'Trượng Gió'
+    material: STONE_SWORD
+    core: BREEZE_ROD
+    cooldown: 8
+    damage: 3
+    description: 'Thổi bay kẻ địch'
+    craftable: true
+  war_pickaxe:
+    name: 'Cuốc Chiến'
+    material: DIAMOND_PICKAXE
+    core: ANCIENT_DEBRIS
+    cooldown: 0
+    damage: 0
+    description: 'Đào 3x3 (ngồi để đào 1 khối)'
+    craftable: true
+  ender_bow:
+    name: 'Cung Ender'
+    material: BOW
+    core: ENDER_EYE
+    cooldown: 20
+    damage: 0
+    description: 'Dịch chuyển tới nơi tên rơi'
+    craftable: true
+  artemis_bow:
+    name: 'Cung Artemis'
+    material: BOW
+    core: SPECTRAL_ARROW
+    cooldown: 10
+    damage: 0
+    description: 'Tên tự đuổi mục tiêu'
+    craftable: true
+  sonic_crossbow:
+    name: 'Nỏ Sóng Âm'
+    material: CROSSBOW
+    core: SCULK_CATALYST
+    cooldown: 15
+    damage: 8
+    description: 'Bắn tia sóng âm'
+    craftable: true
+  corrupted_crossbow:
+    name: 'Nỏ Tha Hóa'
+    material: CROSSBOW
+    core: CRYING_OBSIDIAN
+    cooldown: 12
+    damage: 0
+    description: 'Tên gây Wither'
+    craftable: true
